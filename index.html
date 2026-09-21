@@ -1,247 +1,34 @@
-<!DOCTYPE html>
-<html lang="zh-CN">
+<!doctype html>
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>王逸群 (Yiqun Wang) - Embodied AI Researcher</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yiqun Wang's academic homepage, focused on embodied AI, robot learning, and intelligent diagnostics.">
+  <title>Yiqun Wang | Academic Homepage</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-
-<!-- 右侧固定社交链接 -->
-<div class="fixed-sidebar">
-    <div class="social-links">
-        <a href="https://github.com/22364yiqun" aria-label="GitHub" target="_blank">
-            <i class="fab fa-github"></i>
-        </a>
-        <a href="https://scholar.google.com" aria-label="Google Scholar" target="_blank">
-            <i class="fas fa-graduation-cap"></i>
-        </a>
-    </div>
-</div>
-
-<div class="container">
-    <!-- Hero区域 -->
-    <section id="hero">
-        <div class="hero-content">
-            <div class="hero-text">
-                <h1 class="hero-name">王逸群</h1>
-                <h2 class="hero-tagline">Yiqun Wang</h2>
-                <p class="hero-description">
-                    华中科技大学机械本硕博试验班学生，具备<strong style="color: var(--lightest-slate);">深度学习与机器人系统</strong>的交叉研发能力。
-                    从模型设计到工程实现都有丰富实践经验，在多个研究方向取得实质性成果。
-                </p>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <div class="number">90.04</div>
-                        <div>GPA</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="number">3/27</div>
-                        <div>排名</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="number">4+</div>
-                        <div>科研项目</div>
-                    </div>
-                </div>
-                <div class="hero-buttons">
-                    <a href="https://github.com/22364yiqun" target="_blank" class="btn-primary">
-                        <i class="fab fa-github"></i> GitHub
-                    </a>
-                    <a href="mailto:2236403741@qq.com" class="btn-primary">
-                        <i class="fas fa-envelope"></i> Email
-                    </a>
-                    <a href="#contact" class="btn-secondary">
-                        <i class="fas fa-paper-plane"></i> Contact Me
-                    </a>
-                </div>
-            </div>
-            <div class="hero-profile">
-                <img src="images/profile.jpg" alt="王逸群" class="profile-img">
-            </div>
-        </div>
+<body><div class="wrapper">
+  <aside class="profile-column">
+    <img class="avatar" src="images/profile.jpg" alt="Yiqun Wang"><h1>Yiqun Wang</h1><p class="latin-name">Academic Homepage</p>
+    <p class="position">Undergraduate Student · Embodied AI Researcher</p>
+    <a class="affiliation" href="https://www.hust.edu.cn/" target="_blank" rel="noopener">Huazhong University of Science and Technology<br>School of Mechanical Science and Engineering</a>
+    <p class="email"><i class="fa-regular fa-envelope"></i> 2236403741@qq.com</p>
+    <nav class="social-icons" aria-label="Social links"><a href="https://github.com/22364yiqun" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://scholar.google.com/" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a><a href="mailto:2236403741@qq.com" aria-label="Email"><i class="fa-solid fa-at"></i></a></nav>
+  </aside>
+  <main class="content-column">
+    <section id="about"><h2>About Me</h2><p>Hello, I am Yiqun Wang, an undergraduate student in the Qiming Honors Program at Huazhong University of Science and Technology. My research focuses on <strong>embodied AI, robot learning, and intelligent diagnostics</strong>, with an emphasis on enabling robots to perceive, learn, and act reliably in real-world environments.</p><p>I enjoy taking ideas from model design through engineering deployment, with hands-on experience in deep learning, robotic systems, and cross-platform software development. My weighted average is <strong>90.04/100</strong>, ranking <strong>3rd out of 27</strong> in my major.</p></section>
+    <section id="research"><h2>Research Interests</h2><ul class="interest-list"><li><strong>Embodied AI and robot learning</strong>: visual representations, diffusion policies, and bimanual coordination</li><li><strong>Intelligent diagnostics</strong>: digital twins, lightweight networks, and multi-axis self-attention</li><li><strong>Edge computing</strong>: federated learning, model compression, and heterogeneous deployment</li></ul></section>
+    <section id="education"><h2>Education</h2><div class="timeline-item"><div class="item-heading"><strong>Huazhong University of Science and Technology · Qiming Honors Program</strong><span>2023.09 – Present</span></div><p>School of Mechanical Science and Engineering · B.Eng. student</p><p>Weighted average: 90.04/100 · Rank: 3/27</p></div></section>
+    <section id="projects"><h2>Selected Research</h2>
+      <article class="research-item"><div class="item-heading"><strong>Digital-Twin-Driven Intelligent Diagnosis of Bearing Faults</strong><span>2024.05 – 2024.12</span></div><p>Designed a CNN-ViT dual-branch network to fuse local and global features from bearing vibration signals. Achieved 99.2% diagnostic accuracy with 70% fewer parameters; the work was published in <em>Digital Twin</em> (2025) and led to a patent application.</p></article>
+      <article class="research-item"><div class="item-heading"><strong>Embodied-AI-Driven Bimanual Robot Control at the Edge</strong><span>2025.08 – 2025.11</span></div><p>Built spatially enhanced representations with SEM, extracted multi-scale visual features using Swin Transformer, and generated coordinated bimanual trajectories with a Transformer diffusion policy. INT8 deployment on an RDK platform achieved 30 Hz real-time control with BPU acceleration; the project won a national first prize in the Challenge Cup.</p></article>
+      <article class="research-item"><div class="item-heading"><strong>Federated Learning and Edge Resource Allocation in Heterogeneous Environments</strong><span>2025.01 – 2025.12</span></div><p>Contributed to the CoShare-FSL federated segmentation framework. Developed auxiliary heads for decoupled training and asynchronous optimization, and introduced dataset condensation and lightweight proxy sets to reduce communication and computation while preserving convergence accuracy.</p></article>
+      <article class="research-item"><div class="item-heading"><strong>Robot-Based Inspection and Point-Cloud Processing for Large Aerospace Components</strong><span>First half of 2025</span></div><p>Designed surface parameterization and path-planning algorithms for complete skin scanning with an end-effector camera. Developed a cross-platform C++/Qt point-cloud system integrating ROS and laser tracker communication, followed by system integration and simulation validation.</p></article>
     </section>
-
-    <!-- 教育背景 -->
-    <section id="education">
-        <h2 class="section-title"><span class="number">01.</span> 教育背景</h2>
-        <div class="education-item">
-            <div class="edu-header">
-                <div>
-                    <div class="edu-school">华中科技大学 - 启明实验班</div>
-                    <div style="color: var(--slate); margin-top: 5px;">机械科学与工程学院</div>
-                </div>
-                <div class="edu-time">2023.09 - 至今</div>
-            </div>
-            <p style="color: var(--slate); margin-top: 10px;">
-                <strong style="color: var(--lightest-slate);">学业成绩：</strong>加权平均分 90.04/100，专业排名 3/27
-            </p>
-        </div>
-    </section>
-
-    <!-- 科研项目 -->
-<section id="research">
-    <h2 class="section-title"><span class="number">02.</span> 科研项目</h2>
-
-    <div class="project-item">
-        <div class="project-header">
-            <div>
-                <div class="project-title">数字孪生驱动的轴承故障智能诊断研究</div>
-                <div class="project-time">2024.05 - 2024.12</div>
-            </div>
-            </div>
-        <p class="project-description">
-            设计了CNN-ViT双分支网络架构，有效融合轴承振动信号的局部与全局特征。相比ResNet-18参数量减少60%的情况下，诊断准确率达99.2%。已发表论文于《Digital Twin》期刊（2025年），申请发明专利1项。
-        </p>
-    </div>
-
-    <div class="project-item">
-        <div class="project-header">
-            <div>
-                <div class="project-title">具身智能驱动的双臂机器人端侧操控系统</div>
-                <div class="project-time">2025.08 - 2025.11</div>
-            </div>
-            </div>
-        <p class="project-description">
-            基于 SEM 框架构建空间增强表示，利用 Swin Transformer 提取多尺度视觉特征，并采用基于 Transformer 的扩散策略生成高维双臂协同动作轨迹。通过 INT8 量化部署于地平线 RDK 系列平台，实现 BPU 异构加速下 30Hz 实时控制，支撑项目获“挑战杯”国家级一等奖。
-        </p>
-    </div>
-
-    <div class="project-item">
-        <div class="project-header">
-            <div>
-                <div class="project-title">异构环境下的联邦学习与边缘算力分配</div>
-                <div class="project-time">2025.01 - 2025.12</div>
-            </div>
-            </div>
-        <p class="project-description">
-            参与CoShare-FSL联邦分割学习框架的核心模块研发。设计了辅助头机制，实现前后段模型的解耦训练，支持异步并行优化；引入数据集凝练压缩模块的实现，采用梯度匹配与特征对齐策略构造轻量级代理集，在显著减少通信与计算开销的同时保证收敛精度。
-        </p>
-    </div>
-
-    <div class="project-item">
-        <div class="project-header">
-            <div>
-                <div class="project-title">大型航空构件机器人智能测量与点云处理系统</div>
-                <div class="project-time">2025年上半年</div>
-            </div>
-            </div>
-        <p class="project-description">
-            设计曲面参数化建模与路径优化算法，使机械臂末端相机可以完整扫描蒙皮；基于C++/Qt开发跨平台点云处理系统，集成ROS与激光跟踪仪通信模块，完成系统集成与仿真验证。
-        </p>
-    </div>
-</section>
-
-    <!-- 技能 -->
-    <section id="skills">
-        <h2 class="section-title"><span class="number">03.</span> 专业技能</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <h3>编程语言</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag proficient">Python</span>
-                    <span class="skill-tag proficient">C/C++</span>
-                    <span class="skill-tag">MATLAB</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3>AI与深度学习</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag proficient">PyTorch</span>
-                    <span class="skill-tag">CNN</span>
-                    <span class="skill-tag">Transformer</span>
-                    <span class="skill-tag">Diffusion Policy</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3>机器人开发</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag proficient">ROS/ROS2</span>
-                    <span class="skill-tag">ABB RobotStudio</span>
-                    <span class="skill-tag">PCL</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3>开发工具</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag proficient">Git</span>
-                    <span class="skill-tag proficient">Linux</span>
-                    <span class="skill-tag">Qt</span>
-                    <span class="skill-tag">LaTeX</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3>工程软件</h3>
-                <div class="skill-tags">
-                    <span class="skill-tag proficient">SolidWorks</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 荣誉 -->
-    <section id="awards">
-        <h2 class="section-title"><span class="number">04.</span> 荣誉奖项</h2>
-        <ul class="awards-list">
-            <li class="award-item"><b>华中科技大学 特优生</b> (2025)</li>
-            <li class="award-item"><b>挑战杯"AI+"应用赛道 - 全国一等奖</b> (2025.08)</li>
-            <li class="award-item"><b>第十五届周培源大学生力学竞赛 - 国家级三等奖 / 省一等奖</b> (2025.06)</li>
-            <li class="award-item"><b>美国大学生数学建模竞赛 (MCM/ICM) - S奖</b> (2025.02)</li>
-            <li class="award-item">华中科技大学 学习优秀奖学金、自强奋进奖学金 (2025)</li>
-            <li class="award-item">发明专利：一种基于多轴自注意力与卷积嵌入的轻量化诊断方法 (受理中)</li>
-        </ul>
-
-        <h2 class="section-title" style="margin-top: 60px;"><span class="number">05.</span> 发表成果</h2>
-        <ul class="awards-list">
-            <li class="award-item">
-                <b>Yiqun Wang</b>, et al. "A lightweight method based on multi-axis self-attention and convolutional embedding for digital-twin driven fault diagnosis." <i>Digital Twin</i>, 2025.
-            </li>
-        </ul>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact">
-        <h2 class="section-title"><span class="number">06.</span> Contact Me</h2>
-        <p class="contact-content">
-            我热切期待与志同道合的研究者合作。如果你对具身智能、机器人学习或相关领域感兴趣，欢迎与我联系！
-        </p>
-        <div class="contact-grid">
-            <a href="mailto:2236403741@qq.com" class="contact-card">
-                <i class="fas fa-envelope"></i>
-                <div>
-                    <div style="color: var(--green); font-weight: 600; margin-bottom: 5px;">Email</div>
-                    <span>2236403741@qq.com</span>
-                </div>
-            </a>
-            <a href="https://github.com/22364yiqun" target="_blank" class="contact-card">
-                <i class="fab fa-github"></i>
-                <div>
-                    <div style="color: var(--green); font-weight: 600; margin-bottom: 5px;">GitHub</div>
-                    <span>github.com/22364yiqun</span>
-                </div>
-            </a>
-            <div class="contact-card">
-                <i class="fas fa-map-marker-alt"></i>
-                <div>
-                    <div style="color: var(--green); font-weight: 600; margin-bottom: 5px;">Location</div>
-                    <span>Wuhan, Hubei, China</span>
-                </div>
-            </div>
-        </div>
-    </section>
-</div>
-
-<footer>
-    <p>&copy; 2026 Yiqun Wang | Designed & Built with passion</p>
-</footer>
-
-<script src="js/main.js"></script>
-
-</body>
-</html>
+    <section id="skills"><h2>Skills</h2><div class="skill-groups"><p><strong>Programming</strong><span>Python · C/C++ · MATLAB</span></p><p><strong>AI</strong><span>PyTorch · CNN · Transformer · Diffusion Policy</span></p><p><strong>Robotics</strong><span>ROS/ROS2 · ABB RobotStudio · PCL</span></p><p><strong>Tools</strong><span>Git · Linux · Qt · LaTeX · SolidWorks</span></p></div></section>
+    <section id="awards"><h2>Honors &amp; Awards</h2><ul><li>Outstanding Student, Huazhong University of Science and Technology (2025)</li><li>National First Prize, Challenge Cup AI+ Application Track (2025.08)</li><li>National Third Prize / Provincial First Prize, Zhou Pei-Yuan Mechanics Competition (2025.06)</li><li>S Award, Mathematical Contest in Modeling (MCM/ICM) (2025.02)</li><li>Academic Excellence Scholarship and Self-Improvement Scholarship, HUST (2025)</li><li>Patent application: Lightweight diagnosis using multi-axis self-attention and convolutional embedding (pending)</li></ul></section>
+    <section id="publications"><h2>Publications</h2><ol class="publication-list"><li><strong>Yiqun Wang</strong>, et al. “A lightweight method based on multi-axis self-attention and convolutional embedding for digital-twin driven fault diagnosis.” <em>Digital Twin</em>, 2025.</li></ol></section>
+    <section id="contact"><h2>Contact</h2><p>If you are interested in embodied AI, robot learning, or related engineering problems, feel free to get in touch by email or GitHub.</p><p class="contact-links"><a href="mailto:2236403741@qq.com"><i class="fa-regular fa-envelope"></i> 2236403741@qq.com</a><a href="https://github.com/22364yiqun" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> github.com/22364yiqun</a></p></section>
+    <footer>© 2026 Yiqun Wang · Built with the Minimal Light Academic spirit</footer>
+  </main>
+</div></body></html>
