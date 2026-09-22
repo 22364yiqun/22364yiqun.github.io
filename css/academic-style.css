@@ -91,12 +91,12 @@ li { margin: 6px 0; }
 .item-heading { display: flex; justify-content: space-between; gap: 20px; align-items: baseline; margin-bottom: 4px; }
 .item-heading span { color: var(--muted); font-size: .9rem; white-space: nowrap; }
 
-.publication-list { display: grid; gap: 25px; padding: 0; }
-.publication { display: grid; grid-template-columns: 20% 80%; gap: 0; align-items: start; margin: 0; }
+.publication-list { display: grid; gap: 28px; padding: 0; }
+.publication { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 28px; align-items: center; margin: 0; padding: 18px; border: 1px solid var(--rule); box-shadow: 4px 4px 0 #e0e9f3; }
 .publication.no-media { display: block; }
-.publication-media { display: block; width: auto; margin: 16px; overflow: hidden; }
-.publication-media img { display: block; width: 100%; height: auto; }
-.publication-copy { padding: 8px; }
+.publication-media { display: block; width: 100%; overflow: hidden; }
+.publication-media img { display: block; width: 100%; height: auto; max-height: 210px; object-fit: contain; }
+.publication-copy { padding: 0; }
 .publication h3 { margin: 0 0 5px; font-size: 1.03rem; line-height: 1.45; }
 .publication .authors, .publication .venue, .publication .paper-links, .publication .summary { margin: 0 0 6px; }
 .publication .paper-links a { color: var(--link); }
@@ -109,8 +109,9 @@ footer { padding: 18px 16px 0; color: #888; font-size: .82rem; text-align: cente
   .avatar { position: static; display: block; width: 145px; height: 145px; margin: 0 auto 18px; }
   h1 { font-size: 32px; }
   .skill-groups { grid-template-columns: 1fr; }
-  .publication { grid-template-columns: 1fr; gap: 12px; }
-  .publication-media { width: 100%; max-width: 280px; margin: 0 auto; }
+  .publication { grid-template-columns: 1fr; gap: 18px; padding: 14px; }
+  .publication-media { max-width: 440px; margin: 0 auto; }
+  .publication-media img { max-height: 270px; }
   .publication-copy { padding: 0; }
   .item-heading { display: block; }
   .item-heading span { display: block; margin-top: 2px; }
