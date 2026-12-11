@@ -6,12 +6,29 @@
   <title>Yiqun Wang | Academic Homepage</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="css/academic-style.css">
+  <script src="js/contact.js" defer></script>
 </head>
 <body><div class="wrapper">
   <aside class="profile-column">
     <img class="avatar" src="images/profile.jpg" alt="Yiqun Wang"><h1>Yiqun Wang</h1><p class="latin-name"></p>
     <p class="intro">I am an undergraduate student in the Qiming Honors Program at <a href="https://www.hust.edu.cn/" target="_blank" rel="noopener">Huazhong University of Science and Technology</a>. I am currently conducting research at the <a href="https://www.shlab.org.cn/" target="_blank" rel="noopener">AI Lab</a>. I have hands-on experience in deep learning, robotic systems, and cross-platform software development, and enjoy taking ideas from model design through engineering deployment.</p>
-    <nav class="social-icons" aria-label="Social links"><a href="https://github.com/22364yiqun" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://scholar.google.com/citations?user=WBkr_nIAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener" aria-label="Google Scholar"><i class="fa-solid fa-graduation-cap"></i></a><a href="mailto:wangyiqun062@gmail.com" aria-label="Email"><i class="fa-solid fa-at"></i></a></nav>
+    <nav class="social-icons" aria-label="Social links">
+      <a href="https://github.com/22364yiqun" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+      <a href="https://scholar.google.com/citations?user=WBkr_nIAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>
+      <button class="wechat-trigger" type="button" aria-label="WeChat contact" title="WeChat: wyq18834035164" aria-haspopup="dialog" aria-controls="wechat-contact"><i class="fa-brands fa-weixin" aria-hidden="true"></i></button>
+      <a href="mailto:wangyiqun062@gmail.com" aria-label="Email wangyiqun062@gmail.com" title="Email: wangyiqun062@gmail.com"><i class="fa-solid fa-at" aria-hidden="true"></i></a>
+    </nav>
+    <dialog id="wechat-contact" aria-labelledby="wechat-title" aria-describedby="wechat-help">
+      <h2 id="wechat-title">WeChat contact</h2>
+      <p id="wechat-help">Search this ID in WeChat to add me.</p>
+      <label for="wechat-id">WeChat ID</label>
+      <input id="wechat-id" value="wyq18834035164" readonly autofocus spellcheck="false">
+      <div class="contact-actions">
+        <button id="copy-wechat" type="button">Copy ID</button>
+        <form method="dialog"><button type="submit">Close</button></form>
+      </div>
+      <p id="wechat-status" role="status" aria-live="polite"></p>
+    </dialog>
   </aside>
   <main class="content-column">
     <section id="research"><h2>Research Interests</h2><ul class="interest-list"><li><strong>Embodied AI and robot learning</strong></li><li><strong>Lightweight model design</strong></li><li><strong>Edge computing and distributed learning</strong></li><li><strong>Hardware design</strong></li></ul></section>
