@@ -16,16 +16,22 @@
       <a href="https://github.com/22364yiqun" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
       <a href="https://scholar.google.com/citations?user=WBkr_nIAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>
       <button class="wechat-trigger" type="button" aria-label="WeChat contact" title="WeChat: wyq18834035164" aria-haspopup="dialog" aria-controls="wechat-contact"><i class="fa-brands fa-weixin" aria-hidden="true"></i></button>
-      <a href="mailto:wangyiqun062@gmail.com" aria-label="Email wangyiqun062@gmail.com" title="Email: wangyiqun062@gmail.com"><i class="fa-solid fa-at" aria-hidden="true"></i></a>
+      <a href="mailto:wangyiqun062@gmail.com" aria-label="Email wangyiqun062@gmail.com" title="Email: wangyiqun062@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
     </nav>
     <dialog id="wechat-contact" aria-labelledby="wechat-title" aria-describedby="wechat-help">
-      <h2 id="wechat-title">WeChat contact</h2>
+      <div class="contact-header">
+        <div class="contact-heading">
+          <span class="contact-mark" aria-hidden="true"><i class="fa-brands fa-weixin"></i></span>
+          <h2 id="wechat-title">WeChat</h2>
+        </div>
+        <button class="contact-close" type="button" aria-label="Close WeChat dialog" title="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
       <p id="wechat-help">Search this ID in WeChat to add me.</p>
-      <label for="wechat-id">WeChat ID</label>
+      <label class="contact-label" for="wechat-id">WeChat ID</label>
       <input id="wechat-id" value="wyq18834035164" readonly autofocus spellcheck="false">
       <div class="contact-actions">
-        <button id="copy-wechat" type="button">Copy ID</button>
-        <form method="dialog"><button type="submit">Close</button></form>
+        <button id="copy-wechat" type="button"><i class="fa-regular fa-copy" aria-hidden="true"></i><span>Copy ID</span></button>
+        <form method="dialog"><button class="contact-dismiss" type="submit">Close</button></form>
       </div>
       <p id="wechat-status" role="status" aria-live="polite"></p>
     </dialog>

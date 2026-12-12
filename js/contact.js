@@ -1,25 +1,47 @@
 (() => {
   const trigger = document.querySelector('.wechat-trigger');
   const dialog = document.querySelector('#wechat-contact');
+  const closeBtn = dialog.querySelector('.contact-close');
   const id = document.querySelector('#wechat-id');
   const copy = document.querySelector('#copy-wechat');
+  const copyIcon = copy.querySelector('i');
+  const copyLabel = copy.querySelector('span');
   const status = document.querySelector('#wechat-status');
 
-  trigger.addEventListener('click', () => {
+  const resetCopyState = () => {
     status.textContent = '';
+    delete status.dataset.state;
+    delete copy.dataset.copied;
+    copyIcon.className = 'fa-regular fa-copy';
+    copyLabel.textContent = 'Copy ID';
+  };
+
+  trigger.addEventListener('click', () => {
+    resetCopyState();
     dialog.showModal();
+    id.focus();
     id.select();
   });
 
+  closeBtn.addEventListener('click', () => dialog.close());
+
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+
+  dialog.addEventListener('close', () => trigger.focus());
+
   dialog.addEventListener('keydown', (event) => {
     if (event.key !== 'Tab') return;
-    const last = dialog.querySelector('button[type="submit"]');
-    if (event.shiftKey && document.activeElement === id) {
+    const focusables = [...dialog.querySelectorAll('button, input')];
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
       event.preventDefault();
       last.focus();
     } else if (!event.shiftKey && document.activeElement === last) {
       event.preventDefault();
-      id.focus();
+      first.focus();
     }
   });
 
@@ -41,9 +63,17 @@
     }
 
     if (copied) {
+      status.dataset.state = 'success';
       status.textContent = 'WeChat ID copied.';
+      copy.dataset.copied = 'true';
+      copyIcon.className = 'fa-solid fa-check';
+      copyLabel.textContent = 'Copied';
       if (dialog.open) copy.focus();
     } else {
+      status.dataset.state = 'error';
+      delete copy.dataset.copied;
+      copyIcon.className = 'fa-regular fa-copy';
+      copyLabel.textContent = 'Copy ID';
       status.textContent = 'Could not copy automatically. Select the ID and copy it manually.';
       if (dialog.open) {
         id.focus();
