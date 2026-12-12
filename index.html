@@ -12,28 +12,46 @@
   <aside class="profile-column">
     <img class="avatar" src="images/profile.jpg" alt="Yiqun Wang"><h1>Yiqun Wang</h1><p class="latin-name"></p>
     <p class="intro">I am an undergraduate student in the Qiming Honors Program at <a href="https://www.hust.edu.cn/" target="_blank" rel="noopener">Huazhong University of Science and Technology</a>. I am currently conducting research at the <a href="https://www.shlab.org.cn/" target="_blank" rel="noopener">AI Lab</a>. I have hands-on experience in deep learning, robotic systems, and cross-platform software development, and enjoy taking ideas from model design through engineering deployment.</p>
+    <p class="email">wangyiqun062@gmail.com</p>
     <nav class="social-icons" aria-label="Social links">
       <a href="https://github.com/22364yiqun" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
       <a href="https://scholar.google.com/citations?user=WBkr_nIAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></a>
-      <button class="wechat-trigger" type="button" aria-label="WeChat contact" title="WeChat: wyq18834035164" aria-haspopup="dialog" aria-controls="wechat-contact"><i class="fa-brands fa-weixin" aria-hidden="true"></i></button>
-      <a href="mailto:wangyiqun062@gmail.com" aria-label="Email wangyiqun062@gmail.com" title="Email: wangyiqun062@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+      <button class="contact-trigger wechat-trigger" type="button" aria-label="WeChat contact" title="WeChat: wyq18834035164" aria-haspopup="dialog" aria-controls="wechat-contact"><i class="fa-brands fa-weixin" aria-hidden="true"></i></button>
+      <button class="contact-trigger email-trigger" type="button" aria-label="Email contact" title="Email: wangyiqun062@gmail.com" aria-haspopup="dialog" aria-controls="email-contact"><i class="fa-solid fa-envelope" aria-hidden="true"></i></button>
     </nav>
-    <dialog id="wechat-contact" aria-labelledby="wechat-title" aria-describedby="wechat-help">
+    <dialog id="wechat-contact" class="contact-dialog" aria-labelledby="wechat-title" aria-describedby="wechat-help">
       <div class="contact-header">
         <div class="contact-heading">
           <span class="contact-mark" aria-hidden="true"><i class="fa-brands fa-weixin"></i></span>
-          <h2 id="wechat-title">WeChat</h2>
+          <h2 id="wechat-title" class="contact-title">WeChat</h2>
         </div>
         <button class="contact-close" type="button" aria-label="Close WeChat dialog" title="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
       </div>
-      <p id="wechat-help">Search this ID in WeChat to add me.</p>
+      <p id="wechat-help" class="contact-help">Search this ID in WeChat to add me.</p>
       <label class="contact-label" for="wechat-id">WeChat ID</label>
-      <input id="wechat-id" value="wyq18834035164" readonly autofocus spellcheck="false">
+      <input id="wechat-id" class="contact-value" value="wyq18834035164" readonly autofocus spellcheck="false">
       <div class="contact-actions">
-        <button id="copy-wechat" type="button"><i class="fa-regular fa-copy" aria-hidden="true"></i><span>Copy ID</span></button>
+        <button id="copy-wechat" class="contact-copy" type="button"><i class="fa-regular fa-copy" aria-hidden="true"></i><span>Copy ID</span></button>
         <form method="dialog"><button class="contact-dismiss" type="submit">Close</button></form>
       </div>
-      <p id="wechat-status" role="status" aria-live="polite"></p>
+      <p id="wechat-status" class="contact-status" role="status" aria-live="polite"></p>
+    </dialog>
+    <dialog id="email-contact" class="contact-dialog" aria-labelledby="email-title" aria-describedby="email-help">
+      <div class="contact-header">
+        <div class="contact-heading">
+          <span class="contact-mark" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+          <h2 id="email-title" class="contact-title">Email</h2>
+        </div>
+        <button class="contact-close" type="button" aria-label="Close Email dialog" title="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <p id="email-help" class="contact-help">Copy my email address or open your mail client.</p>
+      <label class="contact-label" for="email-address">Email Address</label>
+      <input id="email-address" class="contact-value" value="wangyiqun062@gmail.com" readonly autofocus spellcheck="false">
+      <div class="contact-actions">
+        <button id="copy-email" class="contact-copy" type="button"><i class="fa-regular fa-copy" aria-hidden="true"></i><span>Copy Email</span></button>
+        <a class="contact-secondary" href="mailto:wangyiqun062@gmail.com">Open Mail App</a>
+      </div>
+      <p id="email-status" class="contact-status" role="status" aria-live="polite"></p>
     </dialog>
   </aside>
   <main class="content-column">
